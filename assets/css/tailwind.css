@@ -1,0 +1,16 @@
+/*
+	Theme Name:   Tailwind Starter
+	Description:  Minimal Tailwind starter theme for WordPress
+	Theme URI:    https://github.com/nickdavis/tailwind-starter/
+	Author:       Nick Davis
+	Author URI:   https://nickdavis.io
+	Update URI:   false
+	Version:      1.0.0
+	License:      GPL-2.0+
+	License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+    Text Domain:  tailwind
+*/
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
